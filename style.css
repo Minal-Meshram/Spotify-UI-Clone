@@ -1,0 +1,343 @@
+body{
+    font-family: "Montserrat", sans-serif;
+   background-color: black;
+    color: white;
+    overflow: hidden;
+    padding-bottom: 72ox;
+}
+.main{
+    display: flex;
+     height: 100vh;
+      /* vh means view port it takes 100% height of the screen  */
+}
+.sidebar{
+    width: 340px;
+    height: 100vh;
+    border-radius: 1rem;
+    background-color: black;
+    
+}
+.main-content{
+    background-color: blue;
+    flex: 1;
+    border-radius: 1rem;
+    overflow: auto;
+    background-color: #121212;
+   padding: 0 1.5rem 0 1.5rem;
+}
+.music-player{
+    background-color: black;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 72px;
+    left: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.1 rem;
+    /* z-index: 1000; */
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+.nav {
+   background-color: rgb(44, 43, 43);
+   border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100px;
+    padding: 0.5rem o.75rem;
+}
+.nav-option{
+    line-height: 2.5rem;
+    opacity: 0.7;
+    padding: 0.5rem 0.75rem;
+}
+
+.nav-option i{
+    font-size: 1.25rem;
+    color: rgb(254, 249, 249);
+    padding-left: 30px;
+}
+.nav-option:hover{
+    opacity: 1;
+  
+}
+.nav-option a{
+    font-size: 1rem;
+    margin: 1rem;
+}
+.library{
+   background-color: #121212;
+    border-radius: 1rem;
+    height: 100%;
+    margin: 0.5rem;
+    padding: 0.5rem 0.75rem;
+}
+.options{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+}
+.lib-option img{
+    height: 1.25rem;
+    width:1.25rem;
+}
+.icons{
+    font-size: 1.25rem;
+    display: flex;
+    opacity: 0.7;
+    margin-right: 1rem;
+}
+.icons:hover{
+    opacity: 1;
+}
+.box{
+    background-color: #232323;
+    border-radius: 0.75rem;
+    height: 10rem;
+    margin: 0.5rem 0 1.75rem ;
+    padding: 0.75rem 1rem;
+}
+.box1{
+    font-weight: 500;
+    font-size: 1rem;
+}
+.box2{
+    font-size:0.85rem;
+    opacity: 0.9rem;
+
+}
+.badge{
+    background-color: #fff;
+    border: none;
+    border-radius: 100px;
+    padding: 0.25rem 1rem;
+    font-weight: 700;
+    margin-top: 0.5rem;
+    height: 2rem;
+    width: fit-content;
+}
+.sticky-nav{
+    background-color: #121212;
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 1rem 0 1rem;
+}
+.sticky-nav-icons {
+   margin-left: 0.75rem;
+
+   
+}
+.sticky-nav-options{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.sticky-nav-options button{
+    margin-left: 1rem;
+}
+.nav-item{
+    margin-right: 1rem;
+}
+.dark-badge{
+    background-color: black;
+    color: white;
+}
+@media(max-width:1000px){
+    .hide
+    {
+        display: none;
+    }
+}
+.card{
+    background-color: #232323;
+    width: 150px;
+    border-radius: 0.8rem;
+    padding: 1rem;
+    margin-left: 1.5rem;
+    margin-top: 1rem;
+}
+.card-container{
+display: flex;
+flex-wrap: wrap;
+
+}
+.card-img{
+    width: 100%;
+    border-radius: 0.8rem;
+}
+.card-title{
+    font-weight: 600;
+}
+.card-info{
+    font-size: 0.85rem;
+    opacity: 0.5rem;
+}
+.footer{
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.line{
+    width: 90%;
+    height: 50%;
+    border-top: 1px solid white;
+    opacity: 0.4;
+}
+.music-player{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.album{
+    width: 25%;
+   color: rgb(201, 21, 51);
+   display: flex;
+   align-items: center;
+   gap: 12px;
+}
+.player-controls{
+      display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    margin-top: 5px;
+
+  
+}
+
+.player{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.controls{
+    width: 25%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    padding-right: 1rem;
+
+}
+.player-control-icon{
+    height: 1rem;
+    margin-right:1.75rem;
+    opacity: 0.7;
+}
+.player-control-img:hover{
+     opacity: 1;
+} 
+.controls-img:hover{
+    opacity: 1;
+    
+}
+.playback-bar{
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.progress-bar{
+    flex: 1;
+    height: 4px;
+    border-radius: 100px;
+    width: 70%;
+    appearance: none;
+    background: #535353;
+    cursor: pointer;
+}
+.progress-bar::-webkit-slider-runnable-track{
+    background-color: #ddd;
+    border-radius: 100px;
+    height: 0.2rem;
+    width: 12px;
+    margin-top: -4px;
+}
+.progress-bar::-webkit-slider-thumb{
+    appearance: none;
+    height: 1rem;
+    width: 1rem;
+    background-color: #1bd760;
+    border-radius: 50%;
+    margin-top: -6px;
+}
+.inside-controls{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    opacity: 0.85;
+    position: relative;
+    margin-right: 0px;
+}
+.controls-img{
+    height: 1.2rem;
+    width: 1.2rem;
+    margin-right: 0.7rem;
+}
+.icon3{
+    height: 1.25rem;
+    width: 1.25rem;
+}
+.icon4{
+    height: 1rem;
+    width: 1.25rem;
+}
+.progress-bar1{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+}
+.progress-bar2{
+    width: 50%;
+    appearance: none;
+    background-color: transparent;
+    cursor: pointer;
+    margin-right: 10px;
+}
+.progress-bar2::-webkit-slider-runnable-track{
+    background-color: #ddd;
+    border-radius: 100px;
+    height: 0.2rem;
+}
+.progress-bar2::-webkit-slider-thumb{
+    appearance: none;
+    height: 1rem;
+    width: 1rem;
+    background-color: #1bd760;
+    border-radius: 70%;
+    margin-top: -6px;
+}
+.icons11{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 2rem;
+    width: 2rem;
+    padding-right: 15px;
+}
+.album img{
+    display: flex;
+    width: 10rem;
+    height: 56px;
+    border-radius: 6px;
+     animation: pulse 2s infinite;
+}
+@keyframes pulse{
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
